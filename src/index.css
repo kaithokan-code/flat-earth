@@ -1,0 +1,13 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{background:#000;color:#e5e5e5;font-family:system-ui,sans-serif}
+.card{background:#0d0d0d;border:1px solid #1f1f1f;border-radius:1rem;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:#22d3ee66;box-shadow:0 0 24px #22d3ee22}
+.btn{position:relative;overflow:hidden;background:#22d3ee;color:#000;font-weight:600;border-radius:.75rem;padding:.5rem 1rem;box-shadow:0 0 14px #22d3ee66;transition:.2s}
+.btn:hover{box-shadow:0 0 26px #22d3eeaa}.btn:active::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,#fff8,transparent 60%);animation:rip .5s}
+.ghost{background:#141414;color:#e5e5e5;box-shadow:none;border:1px solid #262626}
+.inp{width:100%;background:#141414;border:1px solid #262626;border-radius:.75rem;padding:.5rem .75rem;color:#fff;outline:none}.inp:focus{border-color:#22d3ee;box-shadow:0 0 10px #22d3ee55}
+a.lnk,button.lnk{color:#22d3ee;text-shadow:0 0 8px #22d3ee66}
+.sk{background:linear-gradient(90deg,#0d0d0d,#1c1c1c,#0d0d0d);background-size:200% 100%;animation:sh 1.4s infinite;border-radius:1rem;height:140px}
+.spin{animation:rot 60s linear infinite;transform-origin:center}
+@keyframes rot{to{transform:rotate(360deg)}}@keyframes sh{to{background-position:-200% 0}}@keyframes rip{from{opacity:1}to{opacity:0;transform:scale(2)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
